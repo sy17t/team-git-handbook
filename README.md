@@ -4,7 +4,7 @@ A short handbook for beginners about professional practice in software engineeri
 
 ## Team
 
-Team Members: to be added
+Team Members:Sena-7320 — Contributor 3 (Software professionalism and accreditation) — ID:1532/18
 
 ## Pages
 
