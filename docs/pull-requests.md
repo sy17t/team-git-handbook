@@ -55,3 +55,17 @@ This command displays the project's commit history, helping team members underst
 6. Conclusion
 
 A code of ethics and professional conduct is essential in software engineering because technology directly affects people's lives. Software engineers should demonstrate honesty, responsibility, respect, competence, and concern for public safety. Following ethical principles helps build reliable software, maintain professional relationships, and create a positive impact on society.
+
+7. Ethical Challenges in Software Engineering
+
+Software engineers may face ethical challenges when business interests conflict with users' rights and public safety.
+
+For example:
+
+- A company may ask developers to collect more personal information than necessary.
+- A developer may discover a security weakness that could expose users' data.
+- A project manager may pressure engineers to release software before proper testing.
+
+In these situations, software engineers should act responsibly, communicate problems honestly, protect users, and follow professional ethical principles.
+
+Ethical decision-making: Before making an important decision, engineers should consider whether their actions are honest, fair, safe, and respectful of users' rights.
