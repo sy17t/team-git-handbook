@@ -4,7 +4,7 @@ A short handbook for beginners about professional practice in software engineeri
 
 ## Team
 
-Team Members: to be added
+Team Members: Sofonias Melaku Eromo (Contributor)
 
 ## Pages
 
