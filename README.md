@@ -5,13 +5,15 @@ A short handbook for beginners about professional practice in software engineeri
 ## Team
 
 Team Members:
-- Shiferaw Agmasie Getie (Contributor) – ID: ETS1540
-- Slayehu Tamiru Kunbi (Contributor)
-- Simon Yonas Asefaw (Maintainer)
-- Sena Yadeta Etefa (Contributor 3)
-- Sofonias Melaku Eromo (Contributor 2)
 
-## Pages
+| Name | Role | ID |
+| --- | --- | --- |
+| Simon Yonas Asefaw | Maintainer | ETS1554/18 |
+| Sofonias Melaku Eromo | Contributor | ETS1568/18 |
+| Sena Yadeta Etefa | Contributor | ETS1532/18 |
+| Shiferaw Agmasie Getie | Contributor | ETS1540/18 |
+| Slayehu Tamiru Kunbi | Contributor | ETS1565/18 |
+
 ## Pages
 
 | Page | Topic |
