@@ -1,3 +1,5 @@
+# Software Professionalism and Accreditation
+
 Software engineering is a profession that directly affects public safety, privacy, and daily life, so engineers are expected to follow professional standards rather than just writing code that works.
 
 Professionalism means taking responsibility for requirements, testing work carefully, documenting decisions, and communicating honestly with clients and teammates.
@@ -18,3 +20,14 @@ Together, professionalism and accreditation build trust between software enginee
    Name: Sena Yadeta 
    Student ID: 1532/18
    Contributor 3
+
+
+## Example commands
+
+See all branches:
+
+    git branch
+
+Make a new branch and move to it:
+
+    git switch -c feature/branching
