@@ -13,3 +13,10 @@ Git provides several commands that help developers manage and track changes in t
 ```bash
 git status
 git add docs/basic-commands.md
+
+## Additional Example
+
+To view the differences between changes in a file and the previous commit, use:
+
+```bash
+git diff HEAD~1
