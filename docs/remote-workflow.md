@@ -27,3 +27,7 @@ git push -u origin feature/remote-workflow
 Certification helps software engineers demonstrate their professional abilities, while licensing protects software owners and explains the legal rights of users. Both contribute to responsible and professional software development.
 6. Conclusion
 Software certification and licensing play important roles in software engineering. Certification recognizes professional skills, while licensing establishes the legal conditions for using and distributing software.
+Markdown
+## 7. Responsibilities of Software Engineers
+
+Software engineers should understand software license agreements before using, modifying, or distributing software. They should respect intellectual property rights, follow professional standards, and continuously improve their knowledge and skills through professional development and certification.
