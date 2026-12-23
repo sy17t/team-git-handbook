@@ -4,8 +4,11 @@ A short handbook for beginners about professional practice in software engineeri
 
 ## Team
 
-Team Members: Simon Yonas Asefaw (Maintainer)
-Sena Yadeta Etefa — Contributor 3 (Software professionalism and accreditation) — ID:1532/18
+Team Members:
+
+- Simon Yonas Asefaw (Maintainer)
+- Sena Yadeta Etefa (Contributor 3: Software Professionalism and Accreditation, ID: 1532/18)
+- Sofonias Melaku Eromo (Contributor 2, ID: ETS1568/18)
 
 ## Pages
 
