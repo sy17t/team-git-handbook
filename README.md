@@ -5,11 +5,10 @@ A short handbook for beginners about professional practice in software engineeri
 ## Team
 
 Team Members:
-
+- Slayehu Tamiru Kunbi (Contributor)
 - Simon Yonas Asefaw (Maintainer)
-- Sena Yadeta Etefa (Contributor 3: Software Professionalism and Accreditation, ID: 1532/18)
-- Sofonias Melaku Eromo (Contributor 2, ID: ETS1568/18)
-
+- Sena Yadeta Etefa (Contributor 3)
+- Sofonias Melaku Eromo (Contributor 2)
 ## Pages
 
 | Page | Topic |
