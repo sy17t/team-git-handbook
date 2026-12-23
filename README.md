@@ -5,10 +5,13 @@ A short handbook for beginners about professional practice in software engineeri
 ## Team
 
 Team Members:
+- Shiferaw Agmasie Getie (Contributor) – ID: ETS1540
 - Slayehu Tamiru Kunbi (Contributor)
 - Simon Yonas Asefaw (Maintainer)
 - Sena Yadeta Etefa (Contributor 3)
 - Sofonias Melaku Eromo (Contributor 2)
+
+## Pages
 ## Pages
 
 | Page | Topic |
