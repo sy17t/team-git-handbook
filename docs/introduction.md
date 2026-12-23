@@ -27,3 +27,11 @@ Make a new branch and move to it:
 ```bash
 git switch -c feature/introduction
 ```
+
+## Short timeline
+
+- **1950s:** small programs, few rules
+- **1968:** NATO conference on software engineering
+- **1970s:** the Waterfall model becomes common
+- **2001:** the Agile Manifesto
+- **2005:** Git is created by Linus Torvalds
