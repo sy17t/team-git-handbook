@@ -26,3 +26,13 @@ A smart electricity management system monitors energy consumption in buildings a
 ## Conclusion
 
 Software provides important economic, societal, and environmental benefits. However, it can also introduce risks such as financial losses, privacy problems, and increased energy consumption. Responsible software development and proper management are necessary to maximize its benefits and reduce its negative effects.
+
+## Example commands
+
+See which files have changed:
+
+    git status
+
+Save a file for the next commit:
+
+    git add docs/basic-commands.md
