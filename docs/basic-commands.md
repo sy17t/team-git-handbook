@@ -17,11 +17,11 @@ Software can contribute to environmental protection by helping organizations mon
 
 **Example 1: Economic and Societal Impact**
 
-A mobile banking application allows customers to transfer money and pay bills without visiting a bank. This saves time, reduces operating costs, and makes financial services more accessible.
+A mobile banking application allows customers to transfer money, pay bills, and check their account balances without visiting a bank. Economically, this saves time, reduces transportation costs, and makes financial transactions more efficient. Societally, it improves access to financial services for people living in rural areas or far from bank branches. However, users need internet access and digital skills to benefit from these services.
 
 **Example 2: Environmental Safety Impact**
 
-A smart electricity management system monitors energy consumption in a building and helps reduce unnecessary electricity use.
+A smart electricity management system monitors energy consumption in buildings and automatically reduces unnecessary electricity use. This helps reduce energy waste and lowers the demand for electricity generation. As a result, it can help reduce greenhouse gas emissions, especially when electricity is produced using fossil fuels. It also helps organizations manage energy resources more responsibly.
 
 ## Conclusion
 
