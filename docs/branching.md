@@ -13,3 +13,10 @@ Together, professionalism and accreditation build trust between software enginee
 ## Examples
 1. Example accreditation standard: An ABET-accredited software engineering program includes required courses in software ethics, security, and professional practice.
 2. Example professional conduct: A software team follows a professional code of conduct by reporting a security risk to the client instead of hiding it before release.
+3. 
+   
+   Additional note: Professional engineers keep their skills updated through continuous learning and peer review.
+   
+   Name: Sena Yadeta 
+   Student ID: 1532/18
+   Contributor 3
