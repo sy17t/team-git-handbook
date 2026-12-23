@@ -1,4 +1,4 @@
-# Software Professionalism and Accreditation
+Additional note: Professional engineers keep their skills updated through continuous learning and peer review.# Software Professionalism and Accreditation
 
 Software engineering is a profession that directly affects public safety, privacy, and daily life, so engineers are expected to follow professional standards rather than just writing code that works.
 
