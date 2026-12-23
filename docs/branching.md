@@ -1,5 +1,3 @@
-Additional note: Professional engineers keep their skills updated through continuous learning and peer review.# Software Professionalism and Accreditation
-
 Software engineering is a profession that directly affects public safety, privacy, and daily life, so engineers are expected to follow professional standards rather than just writing code that works.
 
 Professionalism means taking responsibility for requirements, testing work carefully, documenting decisions, and communicating honestly with clients and teammates.
@@ -13,7 +11,7 @@ Together, professionalism and accreditation build trust between software enginee
 ## Examples
 1. Example accreditation standard: An ABET-accredited software engineering program includes required courses in software ethics, security, and professional practice.
 2. Example professional conduct: A software team follows a professional code of conduct by reporting a security risk to the client instead of hiding it before release.
-3. 
+   
    
    Additional note: Professional engineers keep their skills updated through continuous learning and peer review.
    
